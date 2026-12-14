@@ -1,0 +1,10 @@
+tensorflow
+keras>=3.15
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+h5py
+kagglehub
